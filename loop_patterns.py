@@ -1,3 +1,10 @@
+#Jeffrey Almendarez
+#cmp131
+#week-08-01
+#loops_pattern.py
+
+
+
 for i in range(1, 11):
     print("+" * i)
 #Pattern A going from 1-10

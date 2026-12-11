@@ -1,3 +1,9 @@
+#Jeffrey Almendarez
+#cmp131
+#week-08-lab01
+#sales_bar_chart.py
+
+
 sales=[]
 for store in range(1,6):
     amount=int(input(f"Enter today sale's for store {store}:"))
